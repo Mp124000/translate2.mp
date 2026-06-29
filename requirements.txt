@@ -1,0 +1,6 @@
+streamlit 
+deep_translator
+edge_tts
+asyncio
+tempfile
+os
